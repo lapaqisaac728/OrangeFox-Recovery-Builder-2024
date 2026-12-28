@@ -45,8 +45,8 @@ jobs:
       - name: Sync OrangeFox Sources
         run: |
           mkdir -p ~/ofox && cd ~/ofox
-          git config --global user.name "lapa728"
-          git config --global user.email "lapa728@https://github.com"
+          git config --global user.name "lapaqisaac728"
+          git config --global user.email "lapaqisaac728@https://github.com"
           repo init --depth=1 -u https://gitlab.com -b fox_${{ github.event.inputs.MANIFEST_BRANCH }}
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
 
