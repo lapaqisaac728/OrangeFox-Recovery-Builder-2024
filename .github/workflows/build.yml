@@ -10,7 +10,7 @@ on:
       DEVICE_TREE:
         description: 'Device Tree URL'
         required: true
-        default:'https://github.com/lapaqisaac728/android_device_motorola_penang_g'
+        default: 'https://github.com/lapaqisaac728/android_device_motorola_penang_g'
       DEVICE_TREE_BRANCH:
         description: 'Device Tree Branch'
         required: true
