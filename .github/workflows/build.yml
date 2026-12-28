@@ -10,7 +10,7 @@ on:
       DEVICE_TREE:
         description: 'Device Tree URL'
         required: true
-        default: 'https://github.com'
+        default:'https://github.com/lapaqisaac728/android_device_motorola_penang_g'
       DEVICE_TREE_BRANCH:
         description: 'Device Tree Branch'
         required: true
@@ -48,7 +48,6 @@ jobs:
           git config --global user.name "lapaqisaac728"
           git config --global user.email "lapaqisaac728@https://github.com"
           repo init --depth=1 -u https://gitlab.com -b fox_${{ github.event.inputs.MANIFEST_BRANCH }}
-          repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
 
       - name: Clone Device Tree
         run: |
