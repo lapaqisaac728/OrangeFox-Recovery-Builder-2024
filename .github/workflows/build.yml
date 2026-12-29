@@ -44,10 +44,12 @@ jobs:
 
       - name: Sync OrangeFox Sources
         run: |
-          mkdir -p ~/ofox && cd ~/ofox
+          mkdir -p ~/OrangeFox_sync && cd ~/OrangeFox_sync
           git config --global user.name "lapaqisaac728"
           git config --global user.email "lapaqisaac728@https://github.com"
-          repo init --depth=1 -u https://gitlab.com/OrangeFox/sync.git -b fox_${{ github.event.inputs.MANIFEST_BRANCH }}
+          git clone https://gitlab.com/OrangeFox/sync.git
+          cd sync
+          ./orangefox_sync.sh --branch ${{ github.event.inputs.MANIFEST_BRANCH }} --path ~/ofox
 
       - name: Clone Device Tree
         run: |
