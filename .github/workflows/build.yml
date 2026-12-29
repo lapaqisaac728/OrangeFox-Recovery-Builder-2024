@@ -64,7 +64,7 @@ jobs:
           export ALLOW_MISSING_DEPENDENCIES=true
           lunch omni_${{ github.event.inputs.DEVICE_NAME }}-eng
           set -e
-          mka adbd bootimage
+          mka adbd bootimage vendorbootimage
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
