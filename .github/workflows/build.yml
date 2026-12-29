@@ -59,7 +59,7 @@ jobs:
           cd ~/ofox
           source build/envsetup.sh
           export ALLOW_MISSING_DEPENDENCIES=true
-          lunch omni_${{ github.event.inputs.DEVICE_NAME }}-eng
+          lunch twrp_${{ github.event.inputs.DEVICE_NAME }}-eng
           mka adbd ${{ github.event.inputs.BUILD_TARGET }}
 
       - name: Upload Artifact
