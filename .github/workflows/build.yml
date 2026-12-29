@@ -64,10 +64,12 @@ jobs:
           export ALLOW_MISSING_DEPENDENCIES=true
           lunch omni_${{ github.event.inputs.DEVICE_NAME }}-eng
           set -e
-          mka adbd ${{ github.event.inputs.BUILD_TARGET }}
+          mka adbd bootimage
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
           name: OrangeFox-${{ github.event.inputs.DEVICE_NAME }}
-          path: ~/ofox/out/target/product/${{ github.event.inputs.DEVICE_NAME }}/*.img
+          path: |
+            ~/ofox/out/target/product/${{ github.event.inputs.DEVICE_NAME }}/*.img
+            ~/ofox/out/target/product/${{ github.event.inputs.DEVICE_NAME }}/*.zip
